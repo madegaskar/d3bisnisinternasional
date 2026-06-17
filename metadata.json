@@ -1,0 +1,6 @@
+{
+  "name": "Profile FEB Unsoed",
+  "description": "Website profil resmi, modern, dan profesional untuk Program Studi Diploma 3 (D3) Bisnis Internasional Fakultas Ekonomi dan Bisnis Universitas Jenderal Soedirman (Unsoed).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
